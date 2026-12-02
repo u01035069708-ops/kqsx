@@ -1,7 +1,58 @@
 [
   {
+    "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 01/12 (Thứ Ba)",
+    "pubDate": "Wed, 02 Dec 2026 13:46:31 GMT",
+    "dateDisplay": "01/12 (Thứ Ba)",
+    "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-1-12-2026/",
+    "prizes": {
+      "db": [
+        "35839"
+      ],
+      "g1": [
+        "23761"
+      ],
+      "g2": [
+        "50776",
+        "88791"
+      ],
+      "g3": [
+        "30240",
+        "82665",
+        "14782",
+        "80144",
+        "45572",
+        "81738"
+      ],
+      "g4": [
+        "0239",
+        "7870",
+        "8489",
+        "6660"
+      ],
+      "g5": [
+        "1549",
+        "1537",
+        "5059",
+        "4237",
+        "9620",
+        "4952"
+      ],
+      "g6": [
+        "412",
+        "804",
+        "085"
+      ],
+      "g7": [
+        "95",
+        "46",
+        "59",
+        "71"
+      ]
+    }
+  },
+  {
     "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 30/11 (Thứ Hai)",
-    "pubDate": "Tue, 01 Dec 2026 14:02:01 GMT",
+    "pubDate": "Wed, 02 Dec 2026 13:46:31 GMT",
     "dateDisplay": "30/11 (Thứ Hai)",
     "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-30-11-2026/",
     "prizes": {
@@ -52,7 +103,7 @@
   },
   {
     "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 29/11 (Chủ Nhật)",
-    "pubDate": "Tue, 01 Dec 2026 14:02:01 GMT",
+    "pubDate": "Wed, 02 Dec 2026 13:46:31 GMT",
     "dateDisplay": "29/11 (Chủ Nhật)",
     "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-29-11-2026/",
     "prizes": {
@@ -103,7 +154,7 @@
   },
   {
     "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 28/11 (Thứ Bảy)",
-    "pubDate": "Tue, 01 Dec 2026 14:02:01 GMT",
+    "pubDate": "Wed, 02 Dec 2026 13:46:31 GMT",
     "dateDisplay": "28/11 (Thứ Bảy)",
     "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-28-11-2026/",
     "prizes": {
@@ -154,7 +205,7 @@
   },
   {
     "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 27/11 (Thứ Sáu)",
-    "pubDate": "Tue, 01 Dec 2026 14:02:01 GMT",
+    "pubDate": "Wed, 02 Dec 2026 13:46:31 GMT",
     "dateDisplay": "27/11 (Thứ Sáu)",
     "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-27-11-2026/",
     "prizes": {
@@ -205,7 +256,7 @@
   },
   {
     "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 26/11 (Thứ Năm)",
-    "pubDate": "Tue, 01 Dec 2026 14:02:01 GMT",
+    "pubDate": "Wed, 02 Dec 2026 13:46:31 GMT",
     "dateDisplay": "26/11 (Thứ Năm)",
     "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-26-11-2026/",
     "prizes": {
@@ -302,57 +353,6 @@
         "24",
         "30",
         "20"
-      ]
-    }
-  },
-  {
-    "title": "KẾT QUẢ XỔ SỐ MIỀN BẮC NGÀY 24/11 (Thứ Ba)",
-    "pubDate": "Mon, 30 Nov 2026 11:01:37 GMT",
-    "dateDisplay": "24/11 (Thứ Ba)",
-    "link": "https://kqxs.net.vn/xo-so-ngay/mien-bac-xsmb-24-11-2026/",
-    "prizes": {
-      "db": [
-        "17489"
-      ],
-      "g1": [
-        "26330"
-      ],
-      "g2": [
-        "72715",
-        "16485"
-      ],
-      "g3": [
-        "70775",
-        "30384",
-        "34195",
-        "58278",
-        "08799",
-        "20923"
-      ],
-      "g4": [
-        "1388",
-        "9253",
-        "6683",
-        "5500"
-      ],
-      "g5": [
-        "3411",
-        "4879",
-        "7065",
-        "7649",
-        "0267",
-        "0653"
-      ],
-      "g6": [
-        "749",
-        "219",
-        "324"
-      ],
-      "g7": [
-        "98",
-        "27",
-        "40",
-        "63"
       ]
     }
   }
